@@ -105,6 +105,11 @@ function switchTab(tabName) {
 
   <div id="crypto" class="tab-content active" markdown="1">
 
+### 2026.8
+- Paper "PRISM: Efficient zkSNARKs for RNS-Based Homomorphic Encryption" accepted by ACM CCS 2026.
+- Paper "NTPIR: Efficient Silent-Preprocessing PIR using NTRU" accepted by ACM CCS 2026.
+- Paper "Wasp: Succinct Non-Interactive Zero-Knowledge Proofs from VOLE" accepted by ACM CCS 2026.
+
 ### 2026.4
 - Paper "[MOAI: Module-Optimizing Architecture for Non-Interactive Secure Transformer Inference](https://eprint.iacr.org/2025/991)" accepted by ICLR 2026.
 
