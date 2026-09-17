@@ -285,6 +285,10 @@ Faster, Leaner, and Simpler](https://eprint.iacr.org/2018/1108.pdf) accepted by 
 
   <div id="ai" class="tab-content" markdown="1">
 
+### 2026.9
+- Paper "[When New Generators Arrive: Lifelong Machine-Generated Text Attribution via Ridge Feature Transfer](https://arxiv.org/abs/2606.05626)" accepted by EMNLP 2026 main.
+- Paper "[Leak-Resistant Unlearning: A New Benchmark for Evaluating Multi-Hop Reasoning Consistency and Recovery Robustnes](https://arxiv.org/html/2608.04519v1)" accepted by EMNLP 2026 findings.
+
 ### 2026.7
 - Paper "One Bad Token Spoils the Barrel: Assessment, Detection, and Remediation of Glitch Tokens in Large Language Models" accepted by Usenix Security 2026.
 
