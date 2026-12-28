@@ -105,10 +105,18 @@ function switchTab(tabName) {
 
   <div id="crypto" class="tab-content active" markdown="1">
 
+### 2026.12
+- Ant Group joined the Hong Kong Monetary Authority's [Quantum Finance Expert Group](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/) as one of six [technology partners](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261221e4a1.pdf).
+- Cheng Hong co-chairs the Applied Cryptography, Blockchain and Distributed Systems track at [ACM ASIACCS 2027](https://asiaccs2027.cityu.edu.mo/program-committee/index.html). Zhelei Zhou serves on the program committee.
+- Cheng Hong and Zhicong Huang serve on the [USENIX Security 2027 program committee](https://www.usenix.org/conference/usenixsecurity27/call-for-papers).
+
+### 2026.9
+- [Chinith](https://www.niccs.org.cn/symmbzyjy/tzgg/pc/content/2100859557292625920/content_2100859557292625920.html), our post-quantum digital signature scheme, entered the first round of China's Next Generation Commercial Cryptography (NGCC) evaluation.
+
 ### 2026.8
-- Paper "PRISM: Efficient zkSNARKs for RNS-Based Homomorphic Encryption" accepted by ACM CCS 2026.
-- Paper "NTPIR: Efficient Silent-Preprocessing PIR using NTRU" accepted by ACM CCS 2026.
-- Paper "Wasp: Succinct Non-Interactive Zero-Knowledge Proofs from VOLE" accepted by ACM CCS 2026.
+- Paper "[PRISM: Efficient zkSNARKs for RNS-Based Homomorphic Encryption](https://eprint.iacr.org/2026/1956)" accepted by ACM CCS 2026.
+- Paper "[NTPIR: Efficient Silent-Preprocessing PIR using NTRU](https://eprint.iacr.org/2026/1910)" accepted by ACM CCS 2026.
+- Paper "[Wasp: Succinct Non-Interactive Zero-Knowledge Proofs from VOLE](https://eprint.iacr.org/2026/1988)" accepted by ACM CCS 2026.
 
 ### 2026.4
 - Paper "[MOAI: Module-Optimizing Architecture for Non-Interactive Secure Transformer Inference](https://eprint.iacr.org/2025/991)" accepted by ICLR 2026.
@@ -120,7 +128,7 @@ function switchTab(tabName) {
 - Paper "Soloist: Distributed SNARK for R1CS with Constant Proof Size" accepted by Eurocrypt 2026.
   
 ### 2026.1
-- Paper "RBOOT: Accelerating Homomorphic Neural Network Inference by Fusing ReLU within Bootstrapping" accepted by USENIX Security 2026. 
+- Paper "[RBOOT: Accelerating Homomorphic Neural Network Inference by Fusing ReLU within Bootstrapping](https://www.usenix.org/conference/usenixsecurity26/presentation/yang-zhaomin)" accepted by USENIX Security 2026. 
   
 ### 2025.11
 - The 'SM2MLKEM768' hybrid post-quantum key exchange protocol, proposed by [Tongsuo](https://github.com/Tongsuo-Project), receives official [TLS code 4590](https://www.iana.org/assignments/tls-parameters/), and has been integrated in [OpenSSL 4.0.0](https://github.com/openssl/openssl/releases/tag/openssl-4.0.0).
@@ -291,11 +299,11 @@ Faster, Leaner, and Simpler](https://eprint.iacr.org/2018/1108.pdf) accepted by 
   <div id="ai" class="tab-content" markdown="1">
 
 ### 2026.9
-- Paper "[When New Generators Arrive: Lifelong Machine-Generated Text Attribution via Ridge Feature Transfer](https://arxiv.org/abs/2606.05626)" accepted by EMNLP 2026 main.
-- Paper "[Leak-Resistant Unlearning: A New Benchmark for Evaluating Multi-Hop Reasoning Consistency and Recovery Robustnes](https://arxiv.org/html/2608.04519v1)" accepted by EMNLP 2026 findings.
+- Paper "[When New Generators Arrive: Lifelong Machine-Generated Text Attribution via Ridge Feature Transfer](https://aclanthology.org/2026.emnlp-main.993/)" accepted by EMNLP 2026 main.
+- Paper "[Leak-Resistant Unlearning: A New Benchmark for Evaluating Multi-Hop Reasoning Consistency and Recovery Robustness](https://aclanthology.org/2026.findings-emnlp.2004/)" accepted by EMNLP 2026 findings.
 
 ### 2026.7
-- Paper "One Bad Token Spoils the Barrel: Assessment, Detection, and Remediation of Glitch Tokens in Large Language Models" accepted by Usenix Security 2026.
+- Paper "[One Bad Token Spoils the Barrel: Assessment, Detection, and Remediation of Glitch Tokens in Large Language Models](https://www.usenix.org/conference/usenixsecurity26/presentation/tang-kunsheng)" accepted by USENIX Security 2026.
 
 ### 2026.5
 - Paper "[Semantic Router: On the Feasibility of Hijacking MLLMs via a Single Adversarial Perturbation](https://arxiv.org/abs/2511.20002)" accepted by ICML 2026.
