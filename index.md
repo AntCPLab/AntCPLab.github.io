@@ -106,6 +106,8 @@ function switchTab(tabName) {
   <div id="crypto" class="tab-content active" markdown="1">
 
 ### 2026.12
+- Paper "SoK: Benchmarking Two-Party Beaver Triple Generation—From Scalars to Matrices" accepted by USENIX Security 2027.
+- Paper "DeepInvert: Semi-Supervised Embedding Inversion Against Obfuscated Language Models" accepted by USENIX Security 2027.
 - Ant Group joined the Hong Kong Monetary Authority's [Quantum Finance Expert Group](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/) as one of six [technology partners](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261221e4a1.pdf).
 - Cheng Hong co-chairs the Applied Cryptography, Blockchain and Distributed Systems track at [ACM ASIACCS 2027](https://asiaccs2027.cityu.edu.mo/program-committee/index.html). Zhelei Zhou serves on the program committee.
 - Cheng Hong and Zhicong Huang serve on the [USENIX Security 2027 program committee](https://www.usenix.org/conference/usenixsecurity27/call-for-papers).
@@ -297,6 +299,9 @@ Faster, Leaner, and Simpler](https://eprint.iacr.org/2018/1108.pdf) accepted by 
 </div>
 
   <div id="ai" class="tab-content" markdown="1">
+
+### 2026.12
+- Paper "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents" accepted by USENIX Security 2027.
 
 ### 2026.9
 - Paper "[When New Generators Arrive: Lifelong Machine-Generated Text Attribution via Ridge Feature Transfer](https://aclanthology.org/2026.emnlp-main.993/)" accepted by EMNLP 2026 main.
