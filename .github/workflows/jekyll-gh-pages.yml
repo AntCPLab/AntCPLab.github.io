@@ -20,7 +20,7 @@ jobs:
       - name: Set up Ruby (with compatible RubyGems)
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.1.4"  # Use a Ruby version with RubyGems >= 3.3.22
+          ruby-version: "3.1.7"  # Use a Ruby version with RubyGems >= 3.3.22
 
       - name: Update RubyGems
         run: |
