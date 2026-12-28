@@ -6,7 +6,7 @@ nav_order: 98
 
 # Alumni
 
-We thank our former colleagues and research interns for their contributions to Ant CP Lab. Participation is voluntary, so this list is incomplete.
+We are proud of our former colleagues and research interns who have contributed to Ant CP Lab and Alibaba Gemini Lab. This list is maintained on a voluntary basis and is not exhaustive.
 
 To add or update your entry, [edit this page on GitHub](https://github.com/AntCPLab/AntCPLab.github.io/edit/master/docs/alumni.md) and submit a pull request. List your name under the year you left the lab. You may also include a personal website and where you went immediately after leaving.
 
