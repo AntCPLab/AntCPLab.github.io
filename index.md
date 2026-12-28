@@ -108,16 +108,18 @@ function switchTab(tabName) {
 ### 2026.12
 - Paper "SoK: Benchmarking Two-Party Beaver Triple Generation—From Scalars to Matrices" accepted by USENIX Security 2027.
 - Ant Group joined the Hong Kong Monetary Authority's [Quantum Finance Expert Group](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/) as one of six [technology partners](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261221e4a1.pdf).
-- Cheng Hong co-chairs the Applied Cryptography, Blockchain and Distributed Systems track at [ACM ASIACCS 2027](https://asiaccs2027.cityu.edu.mo/program-committee/index.html). Zhelei Zhou serves on the program committee.
-- Cheng Hong and Zhicong Huang serve on the [USENIX Security 2027 program committee](https://www.usenix.org/conference/usenixsecurity27/call-for-papers).
 
 ### 2026.9
 - [Chinith](https://www.niccs.org.cn/symmbzyjy/tzgg/pc/content/2100859557292625920/content_2100859557292625920.html), our post-quantum digital signature scheme, entered the first round of China's Next Generation Commercial Cryptography (NGCC) evaluation.
 
 ### 2026.8
+- Cheng Hong and Zhicong Huang serve on the [USENIX Security 2027 program committee](https://www.usenix.org/conference/usenixsecurity27/call-for-papers).
 - Paper "[PRISM: Efficient zkSNARKs for RNS-Based Homomorphic Encryption](https://eprint.iacr.org/2026/1956)" accepted by ACM CCS 2026.
 - Paper "[NTPIR: Efficient Silent-Preprocessing PIR using NTRU](https://eprint.iacr.org/2026/1910)" accepted by ACM CCS 2026.
 - Paper "[Wasp: Succinct Non-Interactive Zero-Knowledge Proofs from VOLE](https://eprint.iacr.org/2026/1988)" accepted by ACM CCS 2026.
+
+### 2026.7
+- Cheng Hong co-chairs the Applied Cryptography, Blockchain and Distributed Systems track at [ACM ASIACCS 2027](https://asiaccs2027.cityu.edu.mo/program-committee/index.html). Zhelei Zhou serves on the program committee.
 
 ### 2026.4
 - Paper "[MOAI: Module-Optimizing Architecture for Non-Interactive Secure Transformer Inference](https://eprint.iacr.org/2025/991)" accepted by ICLR 2026.
