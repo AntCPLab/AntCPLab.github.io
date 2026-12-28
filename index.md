@@ -107,7 +107,7 @@ function switchTab(tabName) {
 
 ### 2026.12
 - Paper "SoK: Benchmarking Two-Party Beaver Triple Generation—From Scalars to Matrices" accepted by USENIX Security 2027.
-- Ant Group joined the Hong Kong Monetary Authority's [Quantum Finance Expert Group](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/) as one of six [technology partners](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261221e4a1.pdf).
+- Cheng Hong represents Ant Group on the Hong Kong Monetary Authority's [Quantum Finance Expert Group](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/). Ant Group is one of the group's six [technology partners](https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261221e4a1.pdf).
 
 ### 2026.9
 - [Chinith](https://www.niccs.org.cn/symmbzyjy/tzgg/pc/content/2100859557292625920/content_2100859557292625920.html), our post-quantum digital signature scheme, entered the first round of China's Next Generation Commercial Cryptography (NGCC) evaluation.
