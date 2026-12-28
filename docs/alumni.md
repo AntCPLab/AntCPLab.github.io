@@ -6,6 +6,10 @@ nav_order: 98
 
 # Alumni
 
+We thank our former colleagues and research interns for their contributions to Ant CP Lab. Participation is voluntary, so this list is incomplete.
+
+To add or update your entry, [edit this page on GitHub](https://github.com/AntCPLab/AntCPLab.github.io/edit/master/docs/alumni.md) and submit a pull request. List your name under the year you left the lab. You may also include a personal website and where you went immediately after leaving.
+
 2025
 + Jiaming He (-> UESTC)
 + [Tianshi Xu](https://tianshi-xu.github.io/)
